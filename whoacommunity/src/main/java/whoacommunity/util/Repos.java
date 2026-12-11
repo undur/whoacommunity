@@ -23,7 +23,7 @@ public class Repos {
 		if( _repos == null ) {
 			_repos = List.of(
 					// Undur repos
-					new Repo( Org.undur, "🤸‍♀️", "wonder-slim", "https://github.com/undur/wonder-slim", true ),
+					new Repo( Org.undur, "🦈", "wonder-slim", "https://github.com/undur/wonder-slim", true ),
 					new Repo( Org.undur, "🌿", "parsley", "https://github.com/undur/Parsley", true ),
 					new Repo( Org.undur, "🤖", "modulo", "https://github.com/undur/modulo", true ),
 					new Repo( Org.undur, "⚙️️", "wonder-slim-deployment", "https://github.com/undur/wonder-slim-deployment", true ),
